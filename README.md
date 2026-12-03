@@ -13,7 +13,7 @@ Application de simulation : le solde et les ordres sont virtuels, aucune opérat
 
 Le projet se développe sur [snack.expo.dev](https://snack.expo.dev).
 
-1. Ouvrir le Snack du projet : [lien du Snack à ajouter].
+1. Ouvrir le Snack du projet : (https://snack.expo.dev/@diallohamid/mon-app).
 2. Vérifier que les dépendances `react-redux`, `@reduxjs/toolkit` et `zustand` sont installées.
 3. Voir l'application dans l'aperçu Web de Snack, ou sur téléphone avec Expo Go en scannant le QR code.
 
