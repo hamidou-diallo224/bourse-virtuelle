@@ -13,15 +13,16 @@ Application de simulation : le solde et les ordres sont virtuels, aucune opérat
 
 Le projet se développe sur [snack.expo.dev](https://snack.expo.dev).
 
-1. Ouvrir le Snack du projet : (https://snack.expo.dev/@diallohamid/mon-app).
+1. Ouvrir le Snack du projet : [Ouvrir le Snack mon-app](https://snack.expo.dev/@diallohamid/mon-app)
 2. Vérifier que les dépendances `react-redux`, `@reduxjs/toolkit` et `zustand` sont installées.
-3. Voir l'application dans l'aperçu Web de Snack, ou sur téléphone avec Expo Go en scannant le QR code.
+3. Voir l'application dans l'aperçu Web de Snack. Sur téléphone, il faut Expo Go et le QR code de Snack (le scan ne fonctionne pas encore de notre côté).
 
-## État d'avancement (semaine 1)
+## État d'avancement (semaine 2)
 
 - Code de départ fourni (exemples de l'énoncé) en place, déclaré dans le premier commit « Code de départ fourni ».
-- Écran d'accueil de départ affiché dans l'aperçu Web de Snack.
-- À faire : achat et vente, portefeuille, gains et pertes, historique, écrans de détail et de portefeuille.
+- Fiche de compréhension 2-A rédigée : écarts entre le cahier des charges et le code de départ, et scénario chiffré (solde final 97 050, 15 actions, prix moyen 210, gain réalisé 200).
+- Source des données : fichier local d'actions fictives (choix du groupe).
+- À faire : achat et vente, portefeuille agrégé, solde partagé, gains et pertes, historique, écrans de détail et de portefeuille.
 
 ## Suivi du travail
 
