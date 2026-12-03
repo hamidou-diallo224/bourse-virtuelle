@@ -116,5 +116,34 @@ Outil : Claude (Anthropic). Explication du protocole, des notions de finance, de
 ---
 
 ## Semaine 2
+## Semaine 2 – Compréhension du projet
 
-projet brousse
+### Ce que chaque membre a tenté
+
+**hamidou-diallo224**
+
+- J'ai testé le code de départ dans l'aperçu Web de Snack, avec 7 tests (A à G). Constats : le solde reste à 100000 ; chaque achat ajoute une ligne sans regrouper les actions ; le montant saisi est ignoré ; la recherche ne réagit pas ; le portefeuille du reducer (compteur « Actions dans le portefeuille ») et celui de Redux (« Portefeuille Redux ») sont deux portefeuilles séparés ; « Vendre » retire tout d'un coup.
+- La fiche de compréhension 2-A a été préparée à partir de l'analyse du code (brouillon rédigé avec l'aide de l'IA), puis confrontée à mes tests : toutes ses affirmations ont été confirmées. [Je dois encore la relire entièrement.]
+- Choix de la source de données : fichier local d'actions fictives, plus simple et plus sûr que l'API (erreur 401 en semaine 1). [À confirmer avec Thierno.]
+- Choix provisoire des extensions : portefeuille agrégé par symbole avec quantité et prix moyen pour moi, solde partagé pour Thierno. [À confirmer avec Thierno.]
+- Lecture des chapitres 4 à 8 du cours : pas encore faite.
+
+**thierno2004 (Diallo Thierno Mamadou)**
+
+- [À compléter par Thierno, avec son propre compte : ce qu'il a tenté cette semaine.]
+
+### Erreurs rencontrées
+
+Aucune nouvelle erreur de code cette semaine. Le scan du QR code sur le téléphone reste non résolu (voir semaine 1).
+
+### Ce qui reste incompris
+
+
+### Questions pour l'enseignant
+
+Les questions de la semaine 1 restent à poser (groupe de 2, Snack à la place de VS Code, démonstration sur téléphone, format du rapport, règle sur l'usage de l'IA).
+
+### Usage de l'IA (résumé)
+
+Outil : Claude (Anthropic). Comparaison du cahier des charges et du code de départ, brouillon de la fiche 2-A, comparaison des options pour la source de données, aide au choix des extensions, brouillons de `TODO.md` et de cette section. Vérifications : tests dans Snack, relecture de la fiche, décisions prises par moi.
+
