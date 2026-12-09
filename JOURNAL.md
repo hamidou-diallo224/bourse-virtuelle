@@ -14,7 +14,7 @@ Rédigé le 26/11/2026
 **hamidou-diallo224**
 
 - J'ai lu l'énoncé, le protocole du professeur et le plan du support de cours.
-- J'ai récupéré le dossier de départ d'une camarade : 7 petits fichiers dans `src` (Context, reducer, Redux, Zustand, données fictives, écran `HomeScreen`) qui reprennent les exemples de l'énoncé. Le dossier n'avait aucun commit Git.
+- J'ai récupéré le dossier de départ de mon binome : 7 petits fichiers dans `src` (Context, reducer, Redux, Zustand, données fictives, écran `HomeScreen`) qui reprennent les exemples de l'énoncé. Le dossier n'avait aucun commit Git.
 - J'ai monté le projet sur Snack (snack.expo.dev). L'application s'affiche dans l'aperçu Web : écran « Marché Boursier », solde de 100000 GNF, boutons Acheter et Vendre AAPL.
 - J'ai calculé à la main le scénario de la fiche 2-A (solde 100 000, achat de 10 actions à 200, achat de 10 à 220, vente de 5 à 250). Résultats : solde final 97 050, 15 actions, prix moyen 210, gain réalisé 200.
 - J'ai testé l'API de l'énoncé avec la clé « demo » : erreur 401.
