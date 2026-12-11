@@ -17,11 +17,18 @@ Le projet se développe sur [snack.expo.dev](https://snack.expo.dev).
 2. Vérifier que les dépendances `react-redux`, `@reduxjs/toolkit` et `zustand` sont installées.
 3. Voir l'application dans l'aperçu Web de Snack. Sur téléphone, il faut Expo Go et le QR code de Snack (le scan ne fonctionne pas encore de notre côté).
 
-## État d'avancement (semaine 2)
+## Décisions de conception (semaine 3)
 
-- Code de départ fourni (exemples de l'énoncé) en place, déclaré dans le premier commit « Code de départ fourni ».
-- Fiche de compréhension 2-A rédigée : écarts entre le cahier des charges et le code de départ, et scénario chiffré (solde final 97 050, 15 actions, prix moyen 210, gain réalisé 200).
-- Source des données : fichier local d'actions fictives (choix du groupe).
+- **Source de vérité** : Redux Toolkit, avec un seul état pour le solde, les positions et les transactions.
+- **Données** : fichier local d'actions fictives, prix en GNF, une seule devise pour tout.
+- **Position** : `symbol`, `quantity`, `averagePrice` (une seule position par action).
+- **Règles de refus d'un ordre** : quantité invalide, solde insuffisant, rien à vendre, quantité détenue insuffisante.
+
+## État d'avancement (semaine 3)
+
+- Code de départ fourni (exemples de l'énoncé) en place, déclaré dans le premier commit « Code de départ fourni ». Il n'a pas encore été modifié.
+- Fiche de compréhension 2-A rédigée et relue.
+- Document de conception 2-D et tableau d'analyse critique 2-B rédigés. Le document 2-D reste à faire valider par le professeur avant le codage des extensions.
 - À faire : achat et vente, portefeuille agrégé, solde partagé, gains et pertes, historique, écrans de détail et de portefeuille.
 
 ## Suivi du travail
