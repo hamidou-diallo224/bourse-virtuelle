@@ -80,7 +80,7 @@ Failed to scan code
 ```
 
 Constat : sur Android, la caméra d'Expo Go ne s'ouvrait pas (Expo Go en SDK 56).
-Essayé : permission caméra autorisée sur le téléphone ; scan avec l'appareil photo du téléphone ; changement de la version du SDK dans Snack, de 56 à 58. Aucun de ces essais n'a fonctionné.
+Essayé : permission caméra autorisée sur le téléphone ; scan avec l'appareil photo du téléphone ; changement de la version du SDK dans Snack, de 56 à 58. Aucun de ces essais n'a fonctionné. Mais sa fonction dans le phone de Thierno
 Résolution : **pas encore**.
 
 **Messages ignorés** (ils viennent de l'aperçu Web de Snack, sans lien avec notre code) :
@@ -139,16 +139,11 @@ Aucune nouvelle erreur de code cette semaine. Le scan du QR code sur le téléph
 
 ### Ce qui reste incompris
 
-- Je n'ai pas encore lu les chapitres 4 à 8 du cours, donc je ne peux pas encore relier mes observations aux notions du cours (useState, useReducer, Context, Redux).
-- [À compléter après la lecture : ce qui reste flou.]
-
+• Dans Chap 4: Composant Reutilisable , Chap5 : uri, safeAreaView, FlatList, Chap6: Immutabilite , useeffect  Chap7; Navigation route.params. Chap8 : Context API ou Redux Toolkit
 ### Questions pour l'enseignant
 
-Les questions de la semaine 1 n'ont pas encore été posées au professeur, car rien ne lui a encore été présenté : groupe de 2, Snack à la place de VS Code, démonstration sur téléphone, format du rapport, règle sur l'usage de l'IA.
+Les questions de la semaine 1 n'ont pas encore été posées au professeur, car rien ne lui a encore été présenté : groupe de 2, Snack à la place de VS Code, démonstration sur téléphone, format du rapport,
 
-### Usage de l'IA (résumé)
-
-Outil : Claude (Anthropic). Comparaison du cahier des charges et du code de départ, brouillon de la fiche 2-A, comparaison des options pour la source de données, aide au choix des extensions, brouillons de `TODO.md` et de cette section. Vérifications : tests dans Snack, relecture de la fiche, décisions prises par moi.
 
 ---
 
@@ -185,14 +180,9 @@ Le scan du QR code sur le téléphone reste non résolu (voir semaine 1).
 
 ### Ce qui reste incompris
 
-- Je n'ai pas encore lu les chapitres 4 à 8 du cours, donc je ne peux pas encore relier mes décisions de conception aux notions du cours.
-- [À compléter après la lecture : ce qui reste flou.]
+• Dans Chap 4: Composant Reutilisable , Chap5 : uri, safeAreaView, FlatList, Chap6: Immutabilite , useeffect  Chap7; Navigation route.params. Chap8 : Context API ou Redux Toolkit
 
 ### Questions pour l'enseignant
 
-- Les questions précédentes n'ont pas encore été posées.
 - Le document de conception 2-D est-il validé, et comment le lui remettre (courriel, en classe, GitHub) ?
 
-### Usage de l'IA (résumé)
-
-Outil : Claude (Anthropic). Explications de la source de vérité et des règles de refus, vérification de mes calculs, brouillons du document 2-D, du tableau 2-B et de cette section. Vérifications : quiz 3 sur 3, scénario refait à la main, 5 ordres testés, preuves du tableau 2-B tirées de mes tests dans Snack.
