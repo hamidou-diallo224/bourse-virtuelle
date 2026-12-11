@@ -1,36 +1,42 @@
 # TODO – Projet Bourse virtuelle
 
 Responsables : **Hamidou** (hamidou-diallo224) et **Thierno** (thierno2004).
+Légende : `[x]` fait, `[ ]` à faire. On coche une case dans un commit quand le travail est vraiment terminé.
 
-## Extensions (attribution provisoire, à confirmer)
+## Extensions (attribution confirmée avec Thierno)
 
 | Extension | Auteur principal | État |
 | --- | --- | --- |
 | Portefeuille agrégé par symbole, avec quantité et prix moyen d'achat | Hamidou | À faire |
 | Solde partagé entre écrans, débité à l'achat et crédité à la vente | Thierno | À faire |
 
-## Terminé
+## Semaine 1 – Mise en place
 
-- Lecture de l'énoncé et du protocole (Hamidou)
-- Code de départ mis sur Snack, application visible dans l'aperçu Web (Hamidou)
-- Dépôt GitHub créé, premier commit « Code de départ fourni » (Hamidou)
-- Thierno ajouté comme collaborateur (Hamidou)
-- Scénario de la fiche 2-A calculé à la main : solde 97 050, 15 actions, prix moyen 210, gain réalisé 200 (Hamidou)
-- Test de l'API avec la clé « demo » : erreur 401 (Hamidou)
-- Tests du code de départ dans Snack, tests A à G (Hamidou)
-- Choix de la source de données : fichier local d'actions fictives (groupe)
+- [x] Lire l'énoncé et le protocole (Hamidou)
+- [x] Mettre le code de départ sur Snack, aperçu Web fonctionnel (Hamidou)
+- [x] Tester l'API avec la clé « demo » : erreur 401 (Hamidou)
+- [x] Créer le dépôt GitHub, premier commit « Code de départ fourni », README (Hamidou)
+- [x] Ajouter Thierno comme collaborateur (Hamidou)
+- [ ] Application visible sur le téléphone : le scan du QR code ne fonctionne pas (Hamidou et Thierno)
+- [ ] Poser au professeur les questions sur le groupe de 2, Snack à la place de VS Code et la démonstration sur téléphone (Hamidou Et Thierno)
 
-## En cours
+## Semaine 2 – Compréhension du projet
 
-- Relecture de la fiche de compréhension 2-A (Hamidou)
+- [x] Calculer à la main le scénario de la fiche 2-A (Hamidou)
+- [x] Tester le code de départ dans Snack, tests A à G (Hamidou)
+- [x] Rédiger la fiche de compréhension 2-A, la relire et la mettre sur GitHub (Hamidou)
+- [x] Choisir la source de données : fichier local d'actions fictives, confirmé avec Thierno (groupe)
+- [x] Attribuer les extensions, confirmé avec Thierno (groupe)
+- [x] Mettre `TODO.md`, `JOURNAL.md` et `README.md` sur GitHub (Hamidou Et Thierno)
+- [ ] Lire les chapitres 4 à 8 du cours (Hamidou et Thierno)
+- [ ] Écrire la partie de Thierno dans `JOURNAL.md` (Thierno)
 
-## À faire – semaine 2
+## Semaine 3 – Conception et analyse critique
 
-- Lire les chapitres 4 à 8 du cours (Hamidou et Thierno)
-- Confirmer ensemble le choix des extensions et de la source de données (Hamidou et Thierno)
-- Écrire la partie de Thierno dans `JOURNAL.md` (Thierno)
-- Ajouter le lien du Snack dans le `README.md` (Hamidou)
-- Poser les questions au professeur : groupe de 2, Snack à la place de VS Code, démonstration sur téléphone, règle sur l'usage de l'IA (Hamidou)
-- QR code : toujours non résolu, à reprendre ou à faire accepter par le professeur (Hamidou)
-
-## À faire – semaine 3
+- [x] Décider de la source de vérité : Redux Toolkit pour le solde, les positions et les transactions (groupe)
+- [x] Définir les structures, les formules, la devise GNF et les quatre règles de refus (groupe)
+- [x] Calculer à la main le deuxième scénario (HamidouEt Thierno)
+- [x] Rédiger un brouillon du document de conception 2-D et du tableau 2-B (Hamidou Et Thierno)
+- [ ] Relire le document 2-D et le tableau 2-B (Hamidou et Thierno)
+- [ ] Mettre le document 2-D, le tableau 2-B et le journal de la semaine 3 sur GitHub (Hamidou Et Thierno)
+- [ ] Faire valider le document 2-D par le professeur **avant** de coder les extensions (groupe)
