@@ -12,9 +12,9 @@ Légende : `[x]` fait, `[ ]` à faire. On coche une case dans un commit quand le
 
 ## Semaine 1 – Mise en place
 
-- [x] Lire l'énoncé et le protocole (Hamidou)
-- [x] Mettre le code de départ sur Snack, aperçu Web fonctionnel (Hamidou)
-- [x] Tester l'API avec la clé « demo » : erreur 401 (Hamidou)
+- [x] Lire l'énoncé et le protocole (Hamidou Et Thierno)
+- [x] Mettre le code de départ sur Snack, aperçu Web fonctionnel (Hamidou Et Thierno)
+- [x] Tester l'API avec la clé « demo » : erreur 401 (Hamidou Et Thierno)
 - [x] Créer le dépôt GitHub, premier commit « Code de départ fourni », README (Hamidou)
 - [x] Ajouter Thierno comme collaborateur (Hamidou)
 - [ ] Application visible sur le téléphone : le scan du QR code ne fonctionne pas (Hamidou et Thierno)
@@ -22,9 +22,9 @@ Légende : `[x]` fait, `[ ]` à faire. On coche une case dans un commit quand le
 
 ## Semaine 2 – Compréhension du projet
 
-- [x] Calculer à la main le scénario de la fiche 2-A (Hamidou)
-- [x] Tester le code de départ dans Snack, tests A à G (Hamidou)
-- [x] Rédiger la fiche de compréhension 2-A, la relire et la mettre sur GitHub (Hamidou)
+- [x] Calculer à la main le scénario de la fiche 2-A (Hamidou Et Thierno)
+- [x] Tester le code de départ dans Snack, tests A à G (Hamidou Et Thierno)
+- [x] Rédiger la fiche de compréhension 2-A, la relire et la mettre sur GitHub (Hamidou Et Thierno)
 - [x] Choisir la source de données : fichier local d'actions fictives, confirmé avec Thierno (groupe)
 - [x] Attribuer les extensions, confirmé avec Thierno (groupe)
 - [x] Mettre `TODO.md`, `JOURNAL.md` et `README.md` sur GitHub (Hamidou Et Thierno)
