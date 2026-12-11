@@ -7,14 +7,14 @@ Membres : Diallo Hamidou (hamidou-diallo224) et Diallo Thierno Mamadou (thierno2
 
 ## Semaine 1 – Mise en place
 
-Rédigé le 26/11/2026
+Rédigé le 03/12/2026
 
 ### Ce que chaque membre a tenté
 
 **hamidou-diallo224**
 
 - J'ai lu l'énoncé, le protocole du professeur et le plan du support de cours.
-- J'ai récupéré le dossier de départ de mon binome : 7 petits fichiers dans `src` (Context, reducer, Redux, Zustand, données fictives, écran `HomeScreen`) qui reprennent les exemples de l'énoncé. Le dossier n'avait aucun commit Git.
+- J'ai récupéré le dossier de départ d'une camarade : 7 petits fichiers dans `src` (Context, reducer, Redux, Zustand, données fictives, écran `HomeScreen`) qui reprennent les exemples de l'énoncé. Le dossier n'avait aucun commit Git.
 - J'ai monté le projet sur Snack (snack.expo.dev). L'application s'affiche dans l'aperçu Web : écran « Marché Boursier », solde de 100000 GNF, boutons Acheter et Vendre AAPL.
 - J'ai calculé à la main le scénario de la fiche 2-A (solde 100 000, achat de 10 actions à 200, achat de 10 à 220, vente de 5 à 250). Résultats : solde final 97 050, 15 actions, prix moyen 210, gain réalisé 200.
 - J'ai testé l'API de l'énoncé avec la clé « demo » : erreur 401.
@@ -22,7 +22,8 @@ Rédigé le 26/11/2026
 
 **thierno2004 (Diallo Thierno Mamadou)**
 
-
+- Ajouté comme collaborateur du dépôt GitHub.
+- [À compléter par Thierno, avec son propre compte : ce qu'il a tenté cette semaine.]
 
 ### Erreurs rencontrées
 
@@ -115,7 +116,6 @@ Outil : Claude (Anthropic). Explication du protocole, des notions de finance, de
 
 ---
 
-## Semaine 2
 ## Semaine 2 – Compréhension du projet
 
 ### Ce que chaque membre a tenté
@@ -123,9 +123,10 @@ Outil : Claude (Anthropic). Explication du protocole, des notions de finance, de
 **hamidou-diallo224**
 
 - J'ai testé le code de départ dans l'aperçu Web de Snack, avec 7 tests (A à G). Constats : le solde reste à 100000 ; chaque achat ajoute une ligne sans regrouper les actions ; le montant saisi est ignoré ; la recherche ne réagit pas ; le portefeuille du reducer (compteur « Actions dans le portefeuille ») et celui de Redux (« Portefeuille Redux ») sont deux portefeuilles séparés ; « Vendre » retire tout d'un coup.
-- La fiche de compréhension 2-A a été préparée à partir de l'analyse du code (brouillon rédigé avec l'aide de l'IA), puis confrontée à mes tests : toutes ses affirmations ont été confirmées. [Je dois encore la relire entièrement.]
-- Choix de la source de données : fichier local d'actions fictives, plus simple et plus sûr que l'API (erreur 401 en semaine 1). [À confirmer avec Thierno.]
-- Choix provisoire des extensions : portefeuille agrégé par symbole avec quantité et prix moyen pour moi, solde partagé pour Thierno. [À confirmer avec Thierno.]
+- La fiche de compréhension 2-A a été préparée à partir de l'analyse du code (brouillon rédigé avec l'aide de l'IA), puis confrontée à mes tests : toutes ses affirmations ont été confirmées. Je l'ai ensuite relue en entier.
+- Choix de la source de données : fichier local d'actions fictives, plus simple et plus sûr que l'API (erreur 401 en semaine 1). Thierno est d'accord.
+- Choix provisoire des extensions : portefeuille agrégé par symbole avec quantité et prix moyen pour moi, solde partagé pour Thierno. Thierno est d'accord.
+- Mis sur GitHub : `TODO.md`, `JOURNAL.md`, `README.md` (lien du Snack et état d'avancement) et la fiche 2-A.
 - Lecture des chapitres 4 à 8 du cours : pas encore faite.
 
 **thierno2004 (Diallo Thierno Mamadou)**
@@ -138,12 +139,60 @@ Aucune nouvelle erreur de code cette semaine. Le scan du QR code sur le téléph
 
 ### Ce qui reste incompris
 
+- Je n'ai pas encore lu les chapitres 4 à 8 du cours, donc je ne peux pas encore relier mes observations aux notions du cours (useState, useReducer, Context, Redux).
+- [À compléter après la lecture : ce qui reste flou.]
 
 ### Questions pour l'enseignant
 
-Les questions de la semaine 1 restent à poser (groupe de 2, Snack à la place de VS Code, démonstration sur téléphone, format du rapport, règle sur l'usage de l'IA).
+Les questions de la semaine 1 n'ont pas encore été posées au professeur, car rien ne lui a encore été présenté : groupe de 2, Snack à la place de VS Code, démonstration sur téléphone, format du rapport, règle sur l'usage de l'IA.
 
 ### Usage de l'IA (résumé)
 
 Outil : Claude (Anthropic). Comparaison du cahier des charges et du code de départ, brouillon de la fiche 2-A, comparaison des options pour la source de données, aide au choix des extensions, brouillons de `TODO.md` et de cette section. Vérifications : tests dans Snack, relecture de la fiche, décisions prises par moi.
 
+---
+
+## Semaine 3 – Conception
+
+### Ce que chaque membre a tenté
+
+**hamidou-diallo224**
+
+- Source de vérité : tout dans Redux Toolkit, un seul slice qui contient le solde, les positions et les transactions. Raison : un ordre modifie le solde et le portefeuille en une seule action, donc ils restent cohérents. Quiz de compréhension : 3 sur 3.
+- Structures de données : une position (`symbol`, `quantity`, `averagePrice`) et une transaction (`id`, `type`, `symbol`, `quantity`, `price`, `date`, `realizedGain`). Devise : GNF pour tout.
+- Formules : prix moyen, gain réalisé, gain latent et valeur du portefeuille.
+- Deuxième scénario calculé à la main (solde 100 000 ; achat de 20 à 150 ; achat de 10 à 180 ; vente de 10 à 200) : soldes 97 000, 95 200 puis 97 200 ; 20 actions ; prix moyen 160 ; gain réalisé 400.
+- Quatre règles de refus d'un ordre (quantité invalide, solde insuffisant, rien à vendre, quantité détenue insuffisante) : 5 ordres testés, 5 réponses justes.
+- Brouillons du document de conception 2-D et du tableau 2-B (6 limites du code de départ, avec les preuves tirées de mes tests A à G), rédigés avec l'aide de l'IA. [Relecture complète à faire.]
+- Rien n'est encore sur GitHub pour la semaine 3, et le document 2-D n'a pas encore été remis au professeur pour validation.
+- Thierno est d'accord avec les décisions du groupe : fichier local, extensions, document 2-D.
+- Lecture des chapitres 4 à 8 du cours : pas encore faite.
+
+**thierno2004 (Diallo Thierno Mamadou)**
+
+- [À compléter par Thierno, avec son propre compte : ce qu'il a tenté cette semaine.]
+
+### Erreurs rencontrées
+
+Aucune erreur de code cette semaine, car aucun code n'a été écrit. Erreurs de calcul sur le deuxième scénario, corrigées :
+
+- partir du mauvais solde au lieu de celui qu'avait laissé l'opération précédente ;
+- donner l'argent total dépensé (4 800) comme prix moyen, au lieu de le diviser par le nombre d'actions achetées (4 800 ÷ 30 = 160) ;
+- donner ce que rapporte la vente (2 000) comme gain, au lieu de le comparer au coût des actions vendues (1 600), soit 400 ;
+- écrire « supérieur à 1 » pour la quantité d'un ordre, alors qu'il faut « supérieur ou égal à 1 ».
+
+Le scan du QR code sur le téléphone reste non résolu (voir semaine 1).
+
+### Ce qui reste incompris
+
+- Je n'ai pas encore lu les chapitres 4 à 8 du cours, donc je ne peux pas encore relier mes décisions de conception aux notions du cours.
+- [À compléter après la lecture : ce qui reste flou.]
+
+### Questions pour l'enseignant
+
+- Les questions précédentes n'ont pas encore été posées.
+- Le document de conception 2-D est-il validé, et comment le lui remettre (courriel, en classe, GitHub) ?
+
+### Usage de l'IA (résumé)
+
+Outil : Claude (Anthropic). Explications de la source de vérité et des règles de refus, vérification de mes calculs, brouillons du document 2-D, du tableau 2-B et de cette section. Vérifications : quiz 3 sur 3, scénario refait à la main, 5 ordres testés, preuves du tableau 2-B tirées de mes tests dans Snack.
